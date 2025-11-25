@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","13741","Logout and try invalid login","","Tue Nov 25 10:09:08 IST 2025","passed","Tue Nov 25 10:09:22 IST 2025","","logoutAndInvalidLogin.spec.ts","",""
+"","11101","Add multiple employees from Excel and verify workflow","","Tue Nov 25 10:09:09 IST 2025","failed","Tue Nov 25 10:09:20 IST 2025","","add-multiple-employees.spec.ts","",""
+"","29926","Add multiple employees from Excel and verify workflow","","Tue Nov 25 10:09:09 IST 2025","passed","Tue Nov 25 10:09:39 IST 2025","","orangehrm.spec.ts","",""
